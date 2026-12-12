@@ -28,16 +28,22 @@ giornata,data,casa,ospite,punti_casa,punti_ospite,stato,verificato_il
 5,2026-11-18,Sanmaurense Pavia,Kids Sport Education Zibido,79,45,Ufficioso,2026-11-29
 5,2026-11-19,Cesmed Centro Basket Locate,Pall. Stradella,55,49,Ufficioso,2026-11-29
 5,2026-11-19,Basket Rozzano Pro Loco,ADM 94 Olympic Team Milano,59,70,Ufficioso,2026-11-29
-5,2026-11-22,Olimpya Siziano,Ebro Milano,,,Da giocare,2026-11-29
-6,2026-11-25,Città di Opera,Olimpya Siziano,74,67,Ufficioso,2026-11-29
-6,2026-11-26,Kids Sport Education Zibido,IULM Alumni Basket,58,80,Ufficioso,2026-11-29
-6,2026-11-26,Cesmed Centro Basket Locate,Basket Rozzano Pro Loco,80,42,Ufficioso,2026-11-29
-6,2026-11-26,Virtus Binasco,Sanmaurense Pavia,72,52,Ufficioso,2026-11-29
-6,2026-11-27,Pall. Stradella,PGS Domino Pavia,,,Da giocare,2026-11-29
-6,2026-11-29,Ebro Milano,ADM 94 Olympic Team Milano,51,58,Ufficioso,2026-11-29
-7,2026-12-01,IULM Alumni Basket,Basket Rozzano Pro Loco,,,Da giocare,2026-11-29
-7,2026-12-02,Ebro Milano,Città di Opera,,,Da giocare,2026-11-29
-7,2026-12-02,Pall. Stradella,Virtus Binasco,,,Da giocare,2026-11-29
-7,2026-12-02,ADM 94 Olympic Team Milano,Kids Sport Education Zibido,67,63,Ufficioso,2026-11-29
-7,2026-12-02,Sanmaurense Pavia,PGS Domino Pavia,,,Da giocare,2026-11-29
-7,2026-12-03,Cesmed Centro Basket Locate,Olimpya Siziano,,,Da giocare,2026-11-29
+5,2026-11-22,Olimpya Siziano,Ebro Milano,81,61,Ufficioso,2026-11-29
+6,2026-11-25,Città di Opera,Olimpya Siziano,74,67,Ufficioso,2026-12-12
+6,2026-11-26,Kids Sport Education Zibido,IULM Alumni Basket,58,80,Ufficioso,2026-12-12
+6,2026-11-26,Cesmed Centro Basket Locate,Basket Rozzano Pro Loco,80,42,Ufficioso,2026-12-12
+6,2026-11-26,Virtus Binasco,Sanmaurense Pavia,72,52,Ufficioso,2026-12-12
+6,2026-11-27,Pall. Stradella,PGS Domino Pavia,47,42,Ufficioso,2026-12-12
+6,2026-11-29,Ebro Milano,ADM 94 Olympic Team Milano,51,58,Ufficioso,2026-12-12
+7,2026-12-01,IULM Alumni Basket,Basket Rozzano Pro Loco,68,44,Ufficioso,2026-12-12
+7,2026-12-02,Ebro Milano,Città di Opera,51,63,Ufficioso,2026-12-12
+7,2026-12-02,Pall. Stradella,Virtus Binasco,74,44,Ufficioso,2026-12-12
+7,2026-12-02,ADM 94 Olympic Team Milano,Kids Sport Education Zibido,67,63,Ufficioso,2026-12-12
+7,2026-12-02,Sanmaurense Pavia,PGS Domino Pavia,60,67,Ufficioso,2026-12-12
+7,2026-12-03,Cesmed Centro Basket Locate,Olimpya Siziano,87,81,Ufficioso,2026-12-12
+8,2026-12-10,Cesmed Centro Basket Locate,Virtus Binasco,81,73,Ufficioso,2026-12-12
+8,2026-12-10,Basket Rozzano Pro Loco,Ebro Milano,29,73,Ufficioso,2026-12-12
+8,2026-12-10,Kids Sport Education Zibido,Pall. Stradella,65,90,Ufficiale,2026-12-12
+8,2026-12-10,Città di Opera,Sanmaurense Pavia,80,41,Ufficioso,2026-12-12
+8,2026-12-11,PGS Domino Pavia,ADM 94 Olympic Team Milano,90,55,Ufficioso,2026-12-12
+8,2026-12-13,Olimpya Siziano,IULM Alumni Basket,,,Da giocare,2026-12-12
